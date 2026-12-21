@@ -258,8 +258,7 @@
     const telefono = CONFIG.SOPORTE_TELEFONO;
     const mensaje =
       "Hola, buen día.\n\n" +
-      "Solicito apoyo con la plataforma de registro de actividades.\n\n" +
-      "Estoy presentando un inconveniente y agradecería que me pudieran orientar para solucionarlo.\n\n" +
+      "Solicito apoyo con la plataforma de registro operativo vehicular.\n\n" +
       "Quedo atento. Gracias.";
 
     const enlace = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
