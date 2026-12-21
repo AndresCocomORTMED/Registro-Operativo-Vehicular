@@ -10,7 +10,7 @@
   const CONFIG = Object.freeze({
     FORM_VIEW_URL: "https://docs.google.com/forms/d/e/REEMPLAZAR_SI_ES_NECESARIO/viewform",
     FORM_BASE_URL: "https://docs.google.com/forms/d/10ui2kExj-zdXkoKHG0KYMoS5MKnSh9BWEOXtqF5lyf8/viewform",
-    ENTRY_UBICACION: "entry.REEMPLAZAR_ID_DE_CAMPO",
+    ENTRY_UBICACION: "entry.800616777",
     APPS_SCRIPT_WEBAPP_URL: "https://script.google.com/macros/s/AKfycbyjoiBwhuPZhESIW8YhOV9cGkWbHxWNuFw3Em_VVsR8SqeUHtiFj-Xi_MswVhj14SVb/exec",
     SOPORTE_TELEFONO: "529999018012",
     GPS_OPTIONS: {
