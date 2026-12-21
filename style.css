@@ -1,0 +1,330 @@
+:root {
+  --color-primary: #0f4c81;
+  --color-primary-hover: #0b3a63;
+  --color-primary-soft: #e8f1f8;
+  --color-whatsapp: #128c7e;
+  --color-whatsapp-hover: #0d6e63;
+  --color-neutral-bg: #f1f5f9;
+  --color-neutral-hover: #e2e8f0;
+  --color-neutral-text: #1e293b;
+  --color-surface: #ffffff;
+  --color-bg: #f4f7fb;
+  --color-text: #0f172a;
+  --color-muted: #475569;
+  --color-border: #cbd5e1;
+  --color-success-bg: #ecfdf5;
+  --color-success-border: #6ee7b7;
+  --color-success-text: #065f46;
+  --color-error-bg: #fef2f2;
+  --color-error-border: #fca5a5;
+  --color-error-text: #991b1b;
+  --color-info-bg: #eff6ff;
+  --color-info-border: #93c5fd;
+  --color-info-text: #1e40af;
+  --radius-card: 20px;
+  --radius-btn: 14px;
+  --shadow-card: 0 18px 40px -12px rgba(15, 23, 42, 0.14);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+  background: radial-gradient(circle at top, #e8f1f8 0%, var(--color-bg) 55%, #eef2f6 100%);
+  color: var(--color-text);
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-wrapper {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-card);
+  padding: 28px 22px 22px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(15, 76, 129, 0.08);
+  animation: fadeSlideIn 0.35s ease-out;
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.brand-badge {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 14px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, var(--color-primary), #1d6fa5);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 20px -6px rgba(15, 76, 129, 0.45);
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  color: var(--color-primary);
+}
+
+.subtitle {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.instruction {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--color-muted);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  width: 100%;
+  border: none;
+  border-radius: var(--radius-btn);
+  padding: 15px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.14s ease, background-color 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.btn:focus-visible {
+  outline: 3px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+.btn-icon {
+  font-size: 1.45rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.btn-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.btn-text strong {
+  font-size: 0.98rem;
+  line-height: 1.25;
+}
+
+.btn-text small {
+  font-size: 0.78rem;
+  opacity: 0.9;
+  line-height: 1.3;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  box-shadow: 0 8px 18px -8px rgba(15, 76, 129, 0.6);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+}
+
+.btn-whatsapp {
+  background-color: var(--color-whatsapp);
+  color: #ffffff;
+  box-shadow: 0 8px 18px -8px rgba(18, 140, 126, 0.55);
+}
+
+.btn-whatsapp:hover:not(:disabled) {
+  background-color: var(--color-whatsapp-hover);
+}
+
+.btn-neutral {
+  background-color: var(--color-neutral-bg);
+  color: var(--color-neutral-text);
+  border: 1px solid var(--color-border);
+}
+
+.btn-neutral:hover:not(:disabled) {
+  background-color: var(--color-neutral-hover);
+}
+
+.status-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 14px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  font-size: 0.86rem;
+  line-height: 1.4;
+  border: 1px solid transparent;
+  animation: fadeSlideIn 0.2s ease-out;
+}
+
+.status-box.info {
+  background-color: var(--color-info-bg);
+  border-color: var(--color-info-border);
+  color: var(--color-info-text);
+}
+
+.status-box.success {
+  background-color: var(--color-success-bg);
+  border-color: var(--color-success-border);
+  color: var(--color-success-text);
+}
+
+.status-box.error {
+  background-color: var(--color-error-bg);
+  border-color: var(--color-error-border);
+  color: var(--color-error-text);
+}
+
+.status-content {
+  flex: 1;
+}
+
+.status-title {
+  margin: 0 0 3px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.status-message {
+  margin: 0;
+}
+
+.status-actions {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.status-link,
+.status-retry {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 13px;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.status-link {
+  background-color: var(--color-primary);
+  color: #ffffff;
+}
+
+.status-retry {
+  background-color: #ffffff;
+  color: var(--color-error-text);
+  border: 1px solid var(--color-error-border);
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(30, 64, 175, 0.22);
+  border-top-color: var(--color-info-text);
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 2px;
+  animation: spin 0.8s linear infinite;
+}
+
+.card-footer {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.privacy-note {
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.45;
+  color: var(--color-muted);
+}
+
+.hidden {
+  display: none !important;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 380px) {
+  .card {
+    padding: 22px 16px 18px;
+  }
+
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  .btn {
+    padding: 13px 14px;
+    gap: 12px;
+  }
+}

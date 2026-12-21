@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f4c81" />
+  <meta name="description" content="Registro de actividades operativas con captura de ubicación GPS y envío por WhatsApp." />
+  <title>Registro de Actividades</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="card" aria-labelledby="page-title">
+      <header class="card-header">
+        <div class="brand-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </div>
+        <h1 id="page-title">REGISTRO DE ACTIVIDADES</h1>
+        <p class="subtitle">Control de movimientos y actividades operativas.</p>
+        <p class="instruction">
+          Selecciona una opción para continuar con tu registro o consultar tu última actividad.
+        </p>
+      </header>
+
+      <div id="status-box" class="status-box hidden" role="status" aria-live="polite">
+        <span id="status-spinner" class="spinner hidden" aria-hidden="true"></span>
+        <div class="status-content">
+          <p id="status-title" class="status-title"></p>
+          <p id="status-message" class="status-message"></p>
+          <div id="status-actions" class="status-actions hidden"></div>
+        </div>
+      </div>
+
+      <div class="actions" role="group" aria-label="Opciones principales">
+        <button id="btn-registrar" type="button" class="btn btn-primary">
+          <span class="btn-icon" aria-hidden="true">📍</span>
+          <span class="btn-text">
+            <strong>Registrar actividad</strong>
+            <small>Captura tu ubicación GPS y abre el formulario</small>
+          </span>
+        </button>
+
+        <button id="btn-compartir" type="button" class="btn btn-whatsapp">
+          <span class="btn-icon" aria-hidden="true">📲</span>
+          <span class="btn-text">
+            <strong>Compartir último registro por WhatsApp</strong>
+            <small>Consulta tu actividad reciente y compártela</small>
+          </span>
+        </button>
+
+        <button id="btn-soporte" type="button" class="btn btn-neutral">
+          <span class="btn-icon" aria-hidden="true">💬</span>
+          <span class="btn-text">
+            <strong>Contactar a soporte</strong>
+            <small>Asistencia directa por WhatsApp</small>
+          </span>
+        </button>
+      </div>
+
+      <footer class="card-footer">
+        <p class="privacy-note">
+          🔒 Tu ubicación se solicita únicamente al pulsar <strong>Registrar actividad</strong> y se incorpora al formulario para validar el movimiento. No se realiza seguimiento en segundo plano.
+        </p>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
